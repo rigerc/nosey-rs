@@ -283,7 +283,7 @@ jobs:
           components: llvm-tools-preview
       - uses: ./.github/actions/setup-rust
       - name: Install verification tooling
-        uses: taiki-e/install-action@c509219cf42fba86913069efd0ade2458c59337b  # v2
+        uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037  # v2
         with:
           tool: cargo-nextest,cargo-llvm-cov,cargo-audit,cargo-deny,cargo-machete
       - name: Install quality-check tooling
@@ -331,7 +331,7 @@ jobs:
           fi
       - name: Upload coverage to Codecov
         if: always()
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5  # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32  # v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./lcov.info
